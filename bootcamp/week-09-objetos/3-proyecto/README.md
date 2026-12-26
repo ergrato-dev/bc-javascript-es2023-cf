@@ -4,6 +4,12 @@
 
 ---
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Implementar un **catálogo por consola** que use todos los conceptos de objetos vistos esta semana: creación de objetos literales, métodos `Object.*`, `Object.hasOwn()`, iteración con `for...in`, spread operator y operaciones sobre arrays de objetos.
