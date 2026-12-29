@@ -15,6 +15,8 @@
 
 ---
 
+> 🚧 **Under construction: 10 of 34 weeks published.** Weeks 01 to 10 are available today; the rest are pending and their syllabus may change.
+
 ## 📋 Description
 
 Intensive **28-week (7-month)** bootcamp focused on mastering modern JavaScript (ES2023). Designed to take students from zero to JavaScript Junior Developer, with emphasis on clean code, best practices, and real-world projects.

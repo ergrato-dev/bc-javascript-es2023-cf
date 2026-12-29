@@ -15,6 +15,8 @@
 
 ---
 
+> 🚧 **En construcción: 10 de 34 semanas publicadas.** Hoy están disponibles las semanas 01 a 10; el resto está pendiente y su temario puede cambiar.
+
 ## 📋 Descripción
 
 Bootcamp intensivo de **34 semanas (~8.5 meses)** enfocado en el dominio de JavaScript moderno (ES2023). Diseñado para llevar a estudiantes de cero a desarrollador JavaScript Junior, con énfasis en código limpio, mejores prácticas y proyectos del mundo real.
